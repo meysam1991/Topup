@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+	<ItemGroup>
+		<PackageReference Include="Flurl.Http" Version="4.0.2" />
+		<PackageReference Include="Microsoft.AspNetCore.StaticFiles" Version="2.3.0" />
+		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+	</ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Topup.Contract\Topup.Contract.csproj" />
+    <ProjectReference Include="..\Topup.Domain\Topup.Domain.csproj" />
+    <ProjectReference Include="..\Topup.Shared\Topup.Shared.csproj" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="Common\Interceptors\" />
+  </ItemGroup>
+
+</Project>
